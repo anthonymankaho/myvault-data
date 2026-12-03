@@ -3532,12 +3532,12 @@
       "company": "MHK",
       "description": "INVENTORY POSTING 2026/12",
       "scheduledDate": "2026-12-23",
-      "status": "Not Started",
+      "status": "Completed",
       "recurring": false,
-      "docResult": "",
-      "completedAt": null,
+      "docResult": "2026/11 BAL C/D 17,634,378.37\n2026/12 BAL C/D 89,781.12",
+      "completedAt": "2026-12-03T01:00:00.000Z",
       "createdAt": "2026-12-03T02:44:38.793Z",
-      "updatedAt": "2026-12-03T02:44:38.793Z"
+      "updatedAt": "2026-12-03T02:45:39.359Z"
     },
     {
       "id": "792c2777fd391f66",
