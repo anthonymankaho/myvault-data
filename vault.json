@@ -2309,7 +2309,7 @@
       "id": "002d55893c8d5b6a",
       "created": "2026-11-04T01:18:16.396Z",
       "title": "API",
-      "notes": "Qwen API Key : sk-sp-H.LLLHH.o7qH.MEUCIQCQ6JMIvzCuV7x0tHPMgQA3mP4eBucH9lPM26WqJ9MxYgIgVWHUvlfQegLRv3CO0Fxin3n2zSqKHXnIUDFtVudQ9CU\n\nQwen API Key 2 : sk-sp-H.RIHDD.860b.MEYCIQDhl47-NDXaex-TdyGE2j4At_0UbwMV_n9dCSt7rpQ06AIhAPm6h-7i3tlMZ1sYvOYqP-dz-m0I_u5uwzjRULxLJ05l\n\nNVIDIA API Key : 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\n\nKimi API Key : sk-kimi-UFEMB8rZlZd52d3I3IAWnUl1n75kvETcdX7uYj5kUPFWjXNSD2LqZyB9e2wkmkgX\n\nGrok GPL_System\nxai-KPsHtODWl7ILZERFpES4M7iC2pbpR7ma2KJmiJWrBDUzKYiOMKL0YShP8EGZuBdlJ5yXAXO23KKZgl5t"
+      "notes": "Qwen API Key : sk-sp-H.RIHDD.qFFZ.MEQCIFG3mG-70byq8sxWv6Kdvzc4iuobBUF-LGbm0pVNhOR1AiBG33oDW8O_qzNJMPzCTlnPkrixO6VAnE385hTPYojDVw"
     }
   ],
   "reports": [
@@ -2350,20 +2350,6 @@
         "latest"
       ],
       "notes": "2026-09 third-party AR ageing, 10 entities (MHK/MTC/MMC/MTL/MUS/MIN/TVS/MUK/MCA/MXL); revision RV2; missing: MJP. Net USD 56,944,664; 80.2% current; 67/69 controls pass; 2 REVIEW. MUK intercompany identity, ageing cut-off date and older-age split are provisional; owner confirmation required. MXL intercompany classifications, including MAY HARVEST INTL LTD, are provisional; owner confirmation required. MXL legal entity name is shown as supplied in the workbook and remains unconfirmed. Login GLOBALAR/GLOBALAR (workflow gate only; customer data embedded). INR at 2026-09 average reference rate; RUFFONI SRL exclusion pending owner confirm. Online HTML report link only; no Excel attachment. Public Pages like MTC Performance Report (Anthony approved public publication 2026-11-17). Build: Desktop\\Global AR Report\\build_ar_report.py + BUILD_AR_REPORT.bat."
-    },
-    {
-      "id": "25e1305449fbb5d7",
-      "created": "2026-12-07T02:12:01.151Z",
-      "name": "MPL Impairment Risk Briefing",
-      "company": "MPL",
-      "period": "2026-12",
-      "status": "Draft",
-      "url": "https://anthonymankaho.github.io/myvault-os/reports/MPL_Impairment_Briefing.html",
-      "tags": [
-        "online",
-        "temp"
-      ],
-      "notes": "Investment property impairment pre-test at 31 Dec 2026 (prepared 7 Dec 2026 from workbook data + 2025 draft audited FS). Reference analysis only - not a formal valuation or HKAS 36 conclusion. Temp report hosted inside myvault-os Pages (no separate repo) per Anthony 2026-12-07; public as-is upload (no login gate) explicitly chosen by Anthony 2026-12-07. Source: Desktop\\MPL_Impairment_Briefing.html."
     }
   ],
   "tasks": [
