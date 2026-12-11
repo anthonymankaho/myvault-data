@@ -2365,6 +2365,37 @@
         "Meyer"
       ],
       "notes": "Draft report, authorized for public publication 8 Dec 2026. Copilot progress estimates cleared unless defined evidence supports them; repository presence does not confirm runtime operation. Named company scopes remain subject to owner review. Qwen connection audit 8 Dec 2026: five Meyer accounting systems + MTC/GPR/HK Tax StudyHub connected (code + relay health; chat not exercised); AR report, Auditor Portal, HKFRS platform and MPL Impairment Briefing have no embedded assistant. Page has EN/中文 toggle and embedded workbook download. Workbook: AI_Applied_Report_Revised_v4.xlsx (Qwen Connection Audit sheet + website links)."
+    },
+    {
+      "id": "fe1998bf6fd969d4",
+      "created": "2026-12-11T06:50:49Z",
+      "name": "MXL Monthly AR Ageing Report",
+      "company": "Other",
+      "period": "2026-10",
+      "status": "Draft",
+      "url": "https://anthonymankaho.github.io/Global_AR_Report/Global_HK_AR_Ageing_Report_2026-10_MXL_RV1.html",
+      "tags": [
+        "online",
+        "monthly",
+        "MXL"
+      ],
+      "notes": "2026-10 MXL gross monthly AR, USD equivalent 7,791,883; 37 customer/currency balances, 1,128 source invoice lines; four source reconciliation controls PASS. Draft, MXL only; no intercompany eliminations; MHK/MTC/MMC were not supplied; legal entity and HK branch mapping await Finance confirmation. Customer details are embedded in the public HTML; source workbook not attached."
+    },
+    {
+      "id": "3ee26e9efb55145e",
+      "created": "2026-12-11T06:50:49Z",
+      "name": "MXL Monthly AR Ageing Report",
+      "company": "Other",
+      "period": "2026-11",
+      "status": "Draft",
+      "url": "https://anthonymankaho.github.io/Global_AR_Report/Global_HK_AR_Ageing_Report_2026-11_MXL_RV1.html",
+      "tags": [
+        "online",
+        "monthly",
+        "MXL",
+        "latest"
+      ],
+      "notes": "2026-11 MXL gross monthly AR, USD equivalent 7,856,680; 33 customer/currency balances, 1,154 source invoice lines; four source reconciliation controls PASS. Draft, MXL only; no intercompany eliminations; MHK/MTC/MMC were not supplied; legal entity and HK branch mapping await Finance confirmation. Customer details are embedded in the public HTML; source workbook not attached."
     }
   ],
   "tasks": [
