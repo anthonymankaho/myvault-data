@@ -2373,13 +2373,13 @@
       "company": "Other",
       "period": "2026-10",
       "status": "Draft",
-      "url": "https://anthonymankaho.github.io/Global_AR_Report/Global_HK_AR_Ageing_Report_2026-10_MXL_RV1.html",
+      "url": "https://anthonymankaho.github.io/Global_AR_Report/Global_HK_AR_Ageing_Report_2026-10_MXL_RV2.html",
       "tags": [
         "online",
         "monthly",
         "MXL"
       ],
-      "notes": "2026-10 MXL gross monthly AR, USD equivalent 7,791,883; 37 customer/currency balances, 1,128 source invoice lines; four source reconciliation controls PASS. Draft, MXL only; no intercompany eliminations; MHK/MTC/MMC were not supplied; legal entity and HK branch mapping await Finance confirmation. Customer details are embedded in the public HTML; source workbook not attached."
+      "notes": "2026-10 MXL gross monthly AR, USD equivalent 7,791,883; 37 customer/currency balances, 1,128 source invoice lines; four source reconciliation controls PASS. Draft, MXL only; no intercompany eliminations; MHK/MTC/MMC were not supplied; legal entity and HK branch mapping await Finance confirmation. Customer details are embedded in the public HTML; source workbook not attached. RV2 adds All / External / Intra-group selection using the MXL customer mapping in Global AR Sep-2026 RV2; MAY HARVEST remains REVIEW pending Finance confirmation. Selection does not apply intercompany eliminations."
     },
     {
       "id": "3ee26e9efb55145e",
@@ -2388,14 +2388,14 @@
       "company": "Other",
       "period": "2026-11",
       "status": "Draft",
-      "url": "https://anthonymankaho.github.io/Global_AR_Report/Global_HK_AR_Ageing_Report_2026-11_MXL_RV1.html",
+      "url": "https://anthonymankaho.github.io/Global_AR_Report/Global_HK_AR_Ageing_Report_2026-11_MXL_RV2.html",
       "tags": [
         "online",
         "monthly",
         "MXL",
         "latest"
       ],
-      "notes": "2026-11 MXL gross monthly AR, USD equivalent 7,856,680; 33 customer/currency balances, 1,154 source invoice lines; four source reconciliation controls PASS. Draft, MXL only; no intercompany eliminations; MHK/MTC/MMC were not supplied; legal entity and HK branch mapping await Finance confirmation. Customer details are embedded in the public HTML; source workbook not attached."
+      "notes": "2026-11 MXL gross monthly AR, USD equivalent 7,856,680; 33 customer/currency balances, 1,154 source invoice lines; four source reconciliation controls PASS. Draft, MXL only; no intercompany eliminations; MHK/MTC/MMC were not supplied; legal entity and HK branch mapping await Finance confirmation. Customer details are embedded in the public HTML; source workbook not attached. RV2 adds All / External / Intra-group selection using the MXL customer mapping in Global AR Sep-2026 RV2; MAY HARVEST remains REVIEW pending Finance confirmation. Selection does not apply intercompany eliminations."
     }
   ],
   "tasks": [
