@@ -2314,6 +2314,21 @@
   ],
   "reports": [
     {
+      "id": "eb20d9def1481436",
+      "name": "MHK Electronic Stocktaking 2026",
+      "company": "Other",
+      "period": "2026-12",
+      "status": "Draft",
+      "url": "file:///C:/Users/User/Desktop/Meyer/MHK/STOCKING%20TAKEING/MHK%20Electronic%20Stocktaking%202026.html",
+      "tags": [
+        "MHK",
+        "stocktaking",
+        "local file"
+      ],
+      "notes": "Local Windows file (available on this PC): file:///C:/Users/User/Desktop/Meyer/MHK/STOCKING%20TAKEING/MHK%20Electronic%20Stocktaking%202026.html",
+      "created": "2026-12-14T03:52:51.963Z"
+    },
+    {
       "id": "e1483e2a244c4613",
       "created": "2026-11-16T08:54:54.803Z",
       "name": "Global Purchase Report",
