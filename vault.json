@@ -2319,13 +2319,13 @@
       "company": "Other",
       "period": "2026-12",
       "status": "Draft",
-      "url": "file:///C:/Users/User/Desktop/Meyer/MHK/STOCKING%20TAKEING/MHK%20Electronic%20Stocktaking%202026.html",
+      "url": "https://anthonymankaho.github.io/myvault-os/reports/MHK_Electronic_Stocktaking_2026.html",
       "tags": [
         "MHK",
         "stocktaking",
         "local file"
       ],
-      "notes": "Local Windows file (available on this PC): file:///C:/Users/User/Desktop/Meyer/MHK/STOCKING%20TAKEING/MHK%20Electronic%20Stocktaking%202026.html",
+      "notes": "One-off MHK physical stocktake report. Supports multiple carton pack sizes per item plus loose balance pieces. Counted total is the sum of all carton lines and balance pieces; Loose Pieces = Book Qty minus Counted Total. Count inputs save in each browser only; export CSV to keep/share a count. Remove this online report when the one-off stocktake is complete.",
       "created": "2026-12-14T03:52:51.963Z"
     },
     {
