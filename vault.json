@@ -3362,12 +3362,12 @@
       "company": "MHK",
       "description": "Payment Transit Email",
       "scheduledDate": "2026-12-04",
-      "status": "Not Started",
+      "status": "Completed",
       "recurring": false,
-      "docResult": "",
-      "completedAt": null,
+      "docResult": "Worker Payroll Summary Report - November 2026",
+      "completedAt": "2026-12-03T04:55:00.000Z",
       "createdAt": "2026-12-03T02:44:38.793Z",
-      "updatedAt": "2026-12-03T02:44:38.793Z"
+      "updatedAt": "2026-12-17T03:11:46.815Z"
     },
     {
       "id": "f162af18c9f183af",
