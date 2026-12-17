@@ -3518,12 +3518,12 @@
       "company": "OTHER",
       "description": "RMB EXCHANGE RATE",
       "scheduledDate": "2026-12-16",
-      "status": "Not Started",
+      "status": "Completed",
       "recurring": false,
-      "docResult": "",
-      "completedAt": null,
+      "docResult": "C:\\Users\\User\\Desktop\\RMB EXCHANGE RATE - CLAUDE\\FIN_Ex Rate HKD-RMB(BOC)_2026-12-14.xlsx — emailed \"RMB(CNH) Exchange Rate as at 2026-12-14\"",
+      "completedAt": "2026-12-14T01:31:00.000Z",
       "createdAt": "2026-12-03T02:44:38.793Z",
-      "updatedAt": "2026-12-03T02:44:38.793Z"
+      "updatedAt": "2026-12-17T03:20:24.862Z"
     },
     {
       "id": "ad3237bd10e37ab7",
