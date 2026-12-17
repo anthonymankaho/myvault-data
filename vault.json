@@ -3349,12 +3349,12 @@
       "company": "OTHER",
       "description": "WEEKLY EXCHANGE RATE",
       "scheduledDate": "2026-12-04",
-      "status": "Not Started",
+      "status": "Completed",
       "recurring": false,
-      "docResult": "",
-      "completedAt": null,
+      "docResult": "C:\\Users\\User\\Desktop\\Weekly Exchange Report - CLAUDE\\Output\\FIN_Ex Rate_PSBUILD_20261206.xlsx",
+      "completedAt": "2026-12-07T01:09:00.000Z",
       "createdAt": "2026-12-03T02:44:38.793Z",
-      "updatedAt": "2026-12-03T02:44:38.793Z"
+      "updatedAt": "2026-12-17T02:14:11.891Z"
     },
     {
       "id": "d588fab2086c62ed",
