@@ -3427,12 +3427,12 @@
       "company": "GPL",
       "description": "FULL SET 2026/11 MANAGEMENT REPORT & BANK STATEMENT - CLAUDE",
       "scheduledDate": "2026-12-09",
-      "status": "Not Started",
+      "status": "Completed",
       "recurring": false,
-      "docResult": "",
-      "completedAt": null,
+      "docResult": "C:\\Users\\User\\Desktop\\Meyer\\GPL\\Gplume Security\\2026\\FIN_GPlume 2026-11_20261209_RV0.xlsx",
+      "completedAt": "2026-12-11T09:22:00.000Z",
       "createdAt": "2026-12-03T02:44:38.793Z",
-      "updatedAt": "2026-12-03T02:44:38.793Z"
+      "updatedAt": "2026-12-17T03:12:26.218Z"
     },
     {
       "id": "45e7256fb202c050",
