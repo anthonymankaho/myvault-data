@@ -3310,12 +3310,12 @@
       "company": "MHK",
       "description": "DOWNLOAD MHK ACT090",
       "scheduledDate": "2026-12-02",
-      "status": "Not Started",
+      "status": "Completed",
       "recurring": false,
-      "docResult": "",
-      "completedAt": null,
+      "docResult": "C:\\Users\\User\\Desktop\\Meyer\\MHK\\JOURNAL\\STOCK ADJ\\ACT090\\EPI_ACT090_20261203_R0.xlsx",
+      "completedAt": "2026-12-03T01:00:00.000Z",
       "createdAt": "2026-12-03T02:44:38.793Z",
-      "updatedAt": "2026-12-03T02:44:38.793Z"
+      "updatedAt": "2026-12-17T02:14:22.597Z"
     },
     {
       "id": "3a89b953da5e24b7",
