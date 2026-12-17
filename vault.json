@@ -3466,12 +3466,12 @@
       "company": "MTC",
       "description": "MTC Performance Report - 2026 Jan-Nov (Interactive HTML: Combined Sales + Purchase + Margin)",
       "scheduledDate": "2026-12-09",
-      "status": "Not Started",
+      "status": "Completed",
       "recurring": false,
-      "docResult": "",
-      "completedAt": null,
+      "docResult": "https://mtc-report.anthonym-354.workers.dev/ — emailed \"MTC Performance and Purchase reports — through November 2026\"",
+      "completedAt": "2026-12-08T08:56:00.000Z",
       "createdAt": "2026-12-03T02:44:38.793Z",
-      "updatedAt": "2026-12-03T02:44:38.793Z"
+      "updatedAt": "2026-12-17T03:14:35.249Z"
     },
     {
       "id": "4aa14002e1f4a109",
