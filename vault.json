@@ -3453,12 +3453,12 @@
       "company": "MHK",
       "description": "JOURNAL- WORKER SALARIES 2026/11 NOV 2026 WORKER PAYROLL & MIB DEBIT NOTED.",
       "scheduledDate": "2026-12-09",
-      "status": "Not Started",
+      "status": "Completed",
       "recurring": false,
-      "docResult": "",
-      "completedAt": null,
+      "docResult": "GL261103 26GLS-00000268",
+      "completedAt": "2026-12-13T01:00:00.000Z",
       "createdAt": "2026-12-03T02:44:38.793Z",
-      "updatedAt": "2026-12-03T02:44:38.793Z"
+      "updatedAt": "2026-12-17T03:11:51.065Z"
     },
     {
       "id": "63a18e0e0ad08969",
